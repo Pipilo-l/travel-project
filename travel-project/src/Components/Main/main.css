@@ -1,0 +1,139 @@
+:root {
+  --PrimaryColor: rgb(0, 0, 255) !important; 
+  --SecondaryColor: hsl(240, 100%, 50%) !important; 
+  --gradientColor: linear-gradient(to right, hsl(200, 100%, 50%), hsl(240, 100%, 40%)) !important;  
+  --whiteColor: hsl(0, 0%, 100%) !important;  
+  --blackColor: hsl(210, 20%, 20%) !important;  
+  --textColor: hsl(210, 4%, 36%) !important;  
+  --whiteColorDeam: hsl(0, 0%, 93%) !important;  
+  --greyText: rgb(180, 180, 255) !important; 
+  --inputColor: rgb(239, 239, 255) !important;  
+  --bodyColor: rgb(240, 240, 255) !important;  
+  --cardBG: rgb(230, 230, 250) !important;  
+}
+.main {
+  width: 100%;
+}
+
+.main .secTitle .title {
+  font-size: 2rem;
+  color: var(--textColor);
+  margin: 2rem 0;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.main .secTitle .title::after {
+  content: "";
+  display: block;
+  margin: 0.5rem auto;
+  width: 50%;
+  height: 3px;
+  background-color: var(--SecondaryColor);
+}
+
+.main .seeContent {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 2rem;
+}
+
+.main .seeContent .singleDestination {
+  width: calc(33.33% - 4rem);
+  margin: 2rem;
+  padding: 2rem;
+  border-radius: 20px;
+  background-color: var(--cardBG);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.main .seeContent .singleDestination:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.main .seeContent .singleDestination .imageDiv {
+  height: 200px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.main .seeContent .singleDestination .imageDiv img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.main .seeContent .singleDestination .cardInfo {
+  padding: 1rem 0;
+}
+
+.main .seeContent .singleDestination .cardInfo .destTitle {
+  font-size: 1.5rem;
+  color: var(--blackcolor);
+  margin-bottom: 1rem;
+}
+
+.main .seeContent .singleDestination .cardInfo .continent {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.main .seeContent .singleDestination .cardInfo .continent .icon {
+  color: var(--textColor);
+  font-size: 1.2rem;
+}
+
+.main .seeContent .singleDestination .cardInfo .continent .name {
+  color: var(--textColor);
+  font-weight: 400;
+}
+
+.main .seeContent .singleDestination .cardInfo .fees {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-top: 1px solid var(--greyText);
+  border-bottom: 1px solid var(--greyText);
+}
+
+.main .seeContent .singleDestination .cardInfo .fees .grade {
+  color: var(--textColor);
+  font-size: 1rem;
+}
+
+.main .seeContent .singleDestination .cardInfo .fees .price {
+  font-size: 1.5rem;
+  color: var(--blackcolor);
+}
+
+.main .seeContent .singleDestination .cardInfo .desc {
+  font-size: 1rem;
+  color: var(--textColor);
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+.main .seeContent .singleDestination .cardInfo .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 0; 
+}
+
+.main .seeContent .singleDestination .cardInfo .btn .icon {
+  font-size: 2rem;  
+  color: var(--whiteColor);
+  background-color: var(--PrimaryColor);
+  border-radius: 50%;
+  padding: 1.2rem;  
+  transition: background-color 0.3s ease;
+}
+
+.main .seeContent .singleDestination .cardInfo .btn .icon:hover {
+  background-color: var(--SecondaryColor);
+}
